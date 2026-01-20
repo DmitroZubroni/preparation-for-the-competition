@@ -1,0 +1,75 @@
+➜  test_Professional npx hardhat test 
+No contracts to compile
+No Solidity tests to compile
+
+Running Solidity tests
+
+  contracts/Counter.t.sol:TokenTest
+    ✔ test_TakeMyAllowance()
+    ✔ test_SignIn()
+    ✔ test_BuyToken()
+
+An unexpected error occurred:
+
+TypeError: Cannot read properties of undefined (reading 'passed')
+    at runAllTests (/home/optimusddaumon/Desktop/module3/test_Professional/node_modules/hardhat/src/internal/builtin-plugins/test/task-action.ts:109:17)
+    at async Promise.all (index 0)
+    at async main (/home/optimusddaumon/Desktop/module3/test_Professional/node_modules/hardhat/src/internal/cli/main.ts:220:5)
+    at async file:///home/optimusddaumon/Desktop/module3/test_Professional/node_modules/hardhat/dist/src/cli.js:21:1
+
+If you think this is a bug in Hardhat, please report it here: https://hardhat.org/report-bug
+➜  test_Professional npx hardhat test solidity --coverage 
+
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> ./contracts/Token.sol
+
+Warning: Contract code size is 31832 bytes and exceeds 24576 bytes (a limit introduced in Spurious Dragon). This contract may not be deployable on Mainnet. Consider enabling the optimizer (with a low "runs" value!), turning off revert strings, or using libraries.
+ --> ./contracts/Token.sol:5:1:
+  |
+5 | contract Token is ERC20("CryptoMonster", "CMON") {
+  | ^ (Relevant source part starts here and spans across multiple lines).
+
+Compiled 1 Solidity file with solc 0.8.28 (evm target: cancun)
+
+Warning: SPDX license identifier not provided in source file. Before publishing, consider adding a comment containing "SPDX-License-Identifier: <SPDX-License>" to each source file. Use "SPDX-License-Identifier: UNLICENSED" for non-open-source code. Please see https://spdx.org for more information.
+--> ./contracts/Token.sol
+
+Warning: Contract code size is 31832 bytes and exceeds 24576 bytes (a limit introduced in Spurious Dragon). This contract may not be deployable on Mainnet. Consider enabling the optimizer (with a low "runs" value!), turning off revert strings, or using libraries.
+ --> ./contracts/Token.sol:5:1:
+  |
+5 | contract Token is ERC20("CryptoMonster", "CMON") {
+  | ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Contract code size is 58127 bytes and exceeds 24576 bytes (a limit introduced in Spurious Dragon). This contract may not be deployable on Mainnet. Consider enabling the optimizer (with a low "runs" value!), turning off revert strings, or using libraries.
+ --> ./contracts/Counter.t.sol:7:1:
+  |
+7 | contract TokenTest is Test {
+  | ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning: Contract initcode size is 60070 bytes and exceeds 49152 bytes (a limit introduced in Shanghai). This contract may not be deployable on Mainnet. Consider enabling the optimizer (with a low "runs" value!), turning off revert strings, or using libraries.
+ --> ./contracts/Counter.t.sol:7:1:
+  |
+7 | contract TokenTest is Test {
+  | ^ (Relevant source part starts here and spans across multiple lines).
+
+Compiled 1 Solidity test file with solc 0.8.28 (evm target: cancun)
+
+Running Solidity tests
+
+  contracts/Counter.t.sol:TokenTest
+    ✔ test_TakeMyAllowance()
+    ✔ test_SignIn()
+    ✔ test_BuyToken()
+
+
+  3 passing
+Saved html report to /home/optimusddaumon/Desktop/module3/test_Professional/coverage/html
+| Coverage Report     |        |             |                                                                                |
+| ------------------- | ------ | ----------- | ------------------------------------------------------------------------------ |
+| File Path           | Line % | Statement % | Uncovered Lines                                                                |
+| contracts/Token.sol | 74.24  | 71.93       | 201-204, 245-247, 252-255, 288-291, 297-310, 312, 330-339, 341, 361-374, 384,… |
+| ------------------- | ------ | ----------- | ------------------------------------------------------------------------------ |
+| Total               | 74.24  | 71.93       |                                                                                |
+
+
+➜  test_Professional 
